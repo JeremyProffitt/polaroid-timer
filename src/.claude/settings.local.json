@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./flash.bat)",
+      "Bash(particle flash:*)",
+      "Bash(particle list:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
